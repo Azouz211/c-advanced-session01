@@ -30,6 +30,16 @@
              * class can have more than one type of parameter
              */
             #endregion
+
+            #region Q4
+            /*
+             * a class can have a generic method that can work with any data type.
+             * and no need to make the whole class generic if we only need a method to be generic.
+             * improves code reusability and reduces code duplication.
+             * 
+             * 
+             */
+            #endregion
         }
     }
 }

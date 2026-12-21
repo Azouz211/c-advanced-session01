@@ -16,5 +16,13 @@ namespace AdvancedC.Generics
             Console.WriteLine($"Value retrieved: {value}");
             return value;
         }
+
+        public void swap(T First, T Second)
+        {
+            T temp = First;
+            First = Second;
+            Second = temp;
+      
+        }
     }
 }
