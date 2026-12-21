@@ -76,12 +76,26 @@ namespace AdvancedC
              * Ref types are not allowed.
              * 
              */
-             
+
             //Container<string> test = new("Ali", "ahmed");  // This will cause a compile-time error because string is a reference type and does not satisfy the struct constraint.
             //Container<int> test = new(5, 10);  // This is valid because int is a value type and satisfies the struct constraint.
 
 
-            #endregion        
+            #endregion
+
+            #region Q8
+
+            /*
+             * 
+             * Class Constraints allow only Ref types to be used as type parameters for a generic class or method.
+             * Value types are not allowed.
+             * 
+             */
+
+            //Container<string> test = new("Ali", "ahmed");  // Valid because string is a reference type and satisfies the class constraint.
+            //Container<int> test = new(5, 10);  // Not valid because int is a value type and does not satisfy the class constraint.
+
+            #endregion
         }
     }
         
