@@ -51,12 +51,25 @@ namespace AdvancedC
 
             #region Q5
             /*
-             * 
+             * done 
              * 
              */
 
 
             #endregion
+
+            #region Q6
+            /*
+             * 
+             *  generic intrface allows you to define a contract for a set of methods and properties that can work with any data type.
+             *  any class that implements the interface must provide an implementation for the methods and properties defined in the interface.
+             *  generic interface promots code reusability and reduces code duplication.
+             *  and it enables strong typing across implementations .
+             */
+
+            #endregion
+
+
         }
     }
 }
