@@ -6,6 +6,14 @@ namespace AdvancedC.Generics
 {
     internal class Container <T>
     {
+
+        public T First { get; set; }
+        public T Second { get; set; }
+        public Container(T first, T second)
+        {
+            First = first;
+            Second = second;
+        }
         public void add(T value)
         {
             Console.WriteLine($"Value added: {value}");
@@ -17,12 +25,14 @@ namespace AdvancedC.Generics
             return value;
         }
 
-        public void swap(T First, T Second)
+        public void swap()
         {
             T temp = First;
             First = Second;
             Second = temp;
-      
+
+            Console.WriteLine($"Values swapped: First = {First}, Second = {Second}");
+
         }
     }
 }

@@ -1,4 +1,7 @@
-﻿namespace AdvancedC
+﻿using AdvancedC.Generics;
+using System.ComponentModel;
+
+namespace AdvancedC
 {
     internal class Program
     {
@@ -38,7 +41,12 @@
              * improves code reusability and reduces code duplication.
              * 
              * 
+             * 
              */
+            Container<int> test = new(5, 10);
+            test.swap();
+
+
             #endregion
         }
     }
