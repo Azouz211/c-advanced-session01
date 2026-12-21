@@ -4,7 +4,7 @@ using System.Text;
 
 namespace AdvancedC.Generics
 {
-    internal class Container <T>
+    internal class Container <T> where T : struct
     {
 
         public T First { get; set; }
