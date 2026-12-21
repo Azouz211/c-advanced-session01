@@ -114,6 +114,13 @@ namespace AdvancedC
              */
             #endregion
 
+            #region Q11 
+
+            /*
+             * base class constraint (where T : BaseClass) restricts a type parameter T so that any argument supplied for it must be BaseClass itself or a class that inherits from it.
+             */
+            #endregion
+
         }
     }
         
