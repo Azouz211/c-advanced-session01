@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace AdvancedC
+{
+    internal class GenericClass <T>
+    {
+        public void add(T value)
+        {
+            Console.WriteLine($"Value added: {value}");
+        }
+
+        public T get(T value)
+        {
+            Console.WriteLine($"Value retrieved: {value}");
+            return value;
+        }
+    }
+}
