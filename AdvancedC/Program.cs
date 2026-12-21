@@ -96,6 +96,16 @@ namespace AdvancedC
             //Container<int> test = new(5, 10);  // Not valid because int is a value type and does not satisfy the class constraint.
 
             #endregion
+
+            #region Q9
+
+            /*
+             *  The new() constraint requires that the type parameter must have a public parameterless constructor.
+             *  it allows you to create instances of the type parameter using the new operator.
+             * 
+             */
+
+            #endregion
         }
     }
         

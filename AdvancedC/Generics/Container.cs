@@ -4,7 +4,7 @@ using System.Text;
 
 namespace AdvancedC.Generics
 {
-    internal class Container<T> where T : class
+    internal class Container<T> where T : new() 
     {
 
         public T First { get; set; }
