@@ -4,7 +4,10 @@ using System.Text;
 
 namespace AdvancedC.Generics
 {
-    internal interface IRepository<T>
+    internal interface IRepository
     {
+
+        public void print();
+
     }
 }

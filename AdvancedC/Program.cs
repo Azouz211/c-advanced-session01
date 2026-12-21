@@ -106,6 +106,14 @@ namespace AdvancedC
              */
 
             #endregion
+
+            #region Q10
+
+            /*
+             * Interface constraints allow you to specify that the type parameter must implement a specific interface.
+             */
+            #endregion
+
         }
     }
         
