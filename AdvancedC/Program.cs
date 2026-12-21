@@ -169,6 +169,18 @@ namespace AdvancedC
              */
             #endregion
 
+            #region Q17
+
+            /*
+             * Covariance (out): Preserves inheritance (Dog → Animal). Safe when producing/returning values only (e.g., IEnumerable<out T>, Func<out TResult>).
+             *
+             * Contravariance (in T): Reverses inheritance (Animal → Dog). Safe when consuming/accepting values only (e.g., Action<in T>, IComparer<in T>).
+             * 
+             * 
+             */
+
+            #endregion
+
         }
     }
         
