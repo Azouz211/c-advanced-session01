@@ -23,6 +23,13 @@
              * Generic class added 
              */
             #endregion
+
+            #region Q3
+
+            /*
+             * class can have more than one type of parameter
+             */
+            #endregion
         }
     }
 }

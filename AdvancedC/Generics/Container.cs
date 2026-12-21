@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace AdvancedC
+namespace AdvancedC.Generics
 {
-    internal class GenericClass <T>
+    internal class Container <T>
     {
         public void add(T value)
         {
