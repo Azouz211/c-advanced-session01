@@ -43,8 +43,17 @@ namespace AdvancedC
              * 
              * 
              */
-            Container<int> test = new(5, 10);
-            test.swap();
+            //Container<int> test = new(5, 10);
+            //test.swap();
+
+
+            #endregion
+
+            #region Q5
+            /*
+             * 
+             * 
+             */
 
 
             #endregion
