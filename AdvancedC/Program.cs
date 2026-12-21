@@ -154,6 +154,13 @@ namespace AdvancedC
              */
             #endregion
 
+            #region Q15
+            /*
+             * covariance lets you use a more derived (more specific) type than originally specified on a generic interface or delegate.
+             * The out keyword declares a generic type parameter as covariant, enforcing that the type is only used in output positions (such as return types), never as a method input.
+             */
+            #endregion
+
         }
     }
         
