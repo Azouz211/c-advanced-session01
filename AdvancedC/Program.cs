@@ -4,7 +4,18 @@
     {
         static void Main(string[] args)
         {
+            #region Q1 
+            /*
+             * Generic Class is a class that can be used with any data type 
+             * it allows you to create a class that can work with different data types without having to write multiple versions of the same class.
+             * 
+             * - we use Generics to create classes, methods, and data structures that can work with any data type.
+             * - better performance because it avoids boxing and unboxing of value types.
+             * - type safety because it allows you to specify the data type that a class or method can work with.
+             * - code reusability because it allows you to create a single class or method that can work with multiple data types.
+             */
 
+            #endregion
         }
     }
 }
