@@ -20,7 +20,7 @@
             #region Q2
 
             /*
-             * 
+             * Generic class added 
              */
             #endregion
         }
