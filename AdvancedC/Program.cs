@@ -143,6 +143,17 @@ namespace AdvancedC
 
             #endregion
 
+            #region Q14
+            /*
+             *  //SafeList<int> safeList = new();
+            //safeList.add(1);
+            //safeList.add(2);
+            //safeList.add(3);
+            //Console.WriteLine(safeList.GetAt(10));
+             * 
+             */
+            #endregion
+
         }
     }
         
