@@ -181,6 +181,14 @@ namespace AdvancedC
 
             #endregion
 
+            #region Q18
+            /*
+             * static members on a generic type are not shared across all closed types—each distinct closed generic type
+             * gets its own separate copy of static fields, static properties, static events, and static constructors.
+             * 
+             */
+            #endregion
+
         }
     }
         
