@@ -161,6 +161,14 @@ namespace AdvancedC
              */
             #endregion
 
+            #region Q16
+
+            /*
+             * contravariance lets you use a less derived (more general / base) type than originally specified on a generic interface or delegate.
+             * The in keyword declares a generic type parameter as contravariant, enforcing that the type is only used in input positions (such as method parameters), never as a return type.
+             */
+            #endregion
+
         }
     }
         
