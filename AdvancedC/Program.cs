@@ -121,6 +121,15 @@ namespace AdvancedC
              */
             #endregion
 
+            #region Q12 
+            /*
+             * You can combine multiple constraints to further restrict the types.
+             * the order of constraints is important. The where clause must come after the type parameter list and before any other constraints.
+             * 
+             */
+
+            #endregion
+
         }
     }
         
